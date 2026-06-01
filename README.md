@@ -26,6 +26,9 @@ Cyber-X-Learn/
 ├── script.js
 └── README.md
 
+Link
+ https://krish-devloper24.github.io/cyber-X-learn/
+
 🎯 Learning Objectives
 
 - Understanding Cybersecurity Basics
